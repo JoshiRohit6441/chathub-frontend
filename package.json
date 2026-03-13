@@ -9,9 +9,25 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "@heroui/button": "^2.2.32",
+    "@heroui/dropdown": "^2.3.32",
+    "@heroui/input": "^2.4.33",
+    "@heroui/navbar": "^2.2.30",
+    "@heroui/react": "^2.8.10",
+    "@heroui/system": "^2.4.28",
+    "@heroui/theme": "^2.4.26",
+    "@reduxjs/toolkit": "^2.11.2",
+    "async-mutex": "^0.5.0",
+    "formik": "^2.4.9",
+    "framer-motion": "^12.35.2",
+    "jwt-decode": "^4.0.0",
     "next": "16.1.6",
     "react": "19.2.3",
-    "react-dom": "19.2.3"
+    "react-dom": "19.2.3",
+    "react-hot-toast": "^2.6.0",
+    "react-redux": "^9.2.0",
+    "socket.io-client": "^4.8.3",
+    "yup": "^1.7.1"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",
