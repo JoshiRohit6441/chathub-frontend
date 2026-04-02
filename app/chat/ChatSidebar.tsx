@@ -4,7 +4,7 @@ import { socket } from "@/lib/socket";
 import {
   useGetGroupPrivateChatQuery,
   useGetProfileQuery,
-  useGetUsersFriendsQuery,
+  useGetUsersQuery,
 } from "@/redux/features/AuthAPI";
 import { useEffect, useMemo, useState } from "react";
 import toast from "react-hot-toast";
@@ -154,7 +154,7 @@ export default function ChatSidebar({
     data: searchUsers,
     isLoading,
     isFetching,
-  } = useGetUsersFriendsQuery(queryParams, {
+  } = useGetUsersQuery(queryParams, {
     skip: activeTab !== "Users" && !isCreateGroupOpen,
   });
 
